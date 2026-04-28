@@ -1,0 +1,8 @@
+services:
+  frontend:
+    ports:
+      - "${CCVC_PORT:-8090}:80"
+
+  backend:
+    volumes:
+      - ./experiments:/app/experiments:ro
